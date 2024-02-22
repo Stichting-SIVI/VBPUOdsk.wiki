@@ -4,7 +4,7 @@ Maak een wijzigingsverzoek in gevallen dat er wensen zijn die duidelijk afwijken
 Een wijzigingsverzoek kan worden ingeschoten als een issue. Geef in ieder geval de volgende informatie mee: 
 
 ## Titel:
-- ** Wijzigingsverzoek:** .....
+- **Wijzigingsverzoek:** .....
 
 ## Aanvraag
 
@@ -15,12 +15,12 @@ Een wijzigingsverzoek kan worden ingeschoten als een issue. Geef in ieder geval 
 
 ## Verzoek
 
-**Rol van de Aanvragende partij**
-- **Pensioenuitvoeringsorganisaties (PUO)**
-- **Fiduciair managers (FM)**
-- **Beleggingsadministrateurs/ Asset serviceprovider (BA)**
-- **Administrateurs cohorten- en beleggingspools (ACB)**
-- **Brokers / Transfer agents (BR)**
+**Rol van de Aanvragende partij
+- Pensioenuitvoeringsorganisaties (PUO)
+- Fiduciair managers (FM)
+- Beleggingsadministrateurs/ Asset serviceprovider (BA)
+- Administrateurs cohorten- en beleggingspools (ACB)
+- Brokers / Transfer agents (BR)
 
 **Documentatie aspecten**
 - Welke aanpassingen moeten in de handleiding worden aangebracht
@@ -36,5 +36,4 @@ Een wijzigingsverzoek kan worden ingeschoten als een issue. Geef in ieder geval 
 
 ## Bijzonderheden
 
-**Aanvullende opmerkingen**
 
