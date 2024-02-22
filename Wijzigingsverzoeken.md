@@ -10,26 +10,26 @@ Een wijzigingsverzoek kan worden ingeschoten als een issue. Geef in ieder geval 
 
 **Aanvrager**
 
-- **emailadres contactpersoon voor de inhoudelijke kant van de zaak**
+- **Emailadres contactpersoon voor de inhoudelijke kant van de zaak**
 - **Organisatie:** 
 
 ## Verzoek
 
 **Rol van de Aanvragende partij**
-- **Pensioenuitvoeringsorganisaties (PUO)
-- **Fiduciair managers (FM)
-- **Beleggingsadministrateurs / Asset service provider (BA)
-- **Administrateurs cohorten- en beleggingspools (ACB)
-- **Brokers / Transfer agents (BR)
+- **Pensioenuitvoeringsorganisaties (PUO)**
+- **Fiduciair managers (FM)**
+- **Beleggingsadministrateurs/ Asset serviceprovider (BA)**
+- **Administrateurs cohorten- en beleggingspools (ACB)**
+- **Brokers / Transfer agents (BR)**
 
 **Documentatie aspecten**
 - Welke aanpassingen moeten in de handleiding worden aangebracht
 - Voorbeeldbericht met gewijzgde json
-- UML overzicht (xml) aangemaakt bijvoorbeeld via[drawio](https://www.drawio.com/) met de situatie voor en na de aanpassing
+- UML overzicht (deelbaar/herbruikbaar) aangemaakt bijvoorbeeld via[drawio](https://www.drawio.com/) met de situatie voor en na de aanpassing.
 - Eventuele validaties (verbandscontroles)
 
 ## Probleemomschrijving
-# 
+
 ## Omschrijving oplossingsrichting
 
 ## Argumentatie oplossingsrichting
