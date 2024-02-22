@@ -1,7 +1,7 @@
 # Gebruik wijzigingsverzoek
-Maak een wijzigingsverzoek in gevallen dat er wensen zijn die duidelijk afwijken van de geldende structuren in de handleiding.
+Maak een wijzigingsverzoek in gevallen dat er wensen zijn die ***duidelijk afwijken van de geldende structuren*** in de handleiding.
 
-Een wijzigingsverzoek kan worden ingeschoten als een issue. Geef in ieder geval de volgende informatie mee: 
+# Een wijzigingsverzoek kan worden ingeschoten als een issue. Geef in ieder geval de volgende informatie mee: 
 
 ## Titel:
 - **Wijzigingsverzoek:** .....
