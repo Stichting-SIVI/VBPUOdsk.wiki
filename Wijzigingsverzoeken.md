@@ -4,13 +4,13 @@ Maak een wijzigingsverzoek in gevallen dat er wensen zijn die duidelijk afwijken
 Een wijzigingsverzoek kan worden ingeschoten als een issue. Geef in ieder geval de volgende informatie mee: 
 
 ## Titel:
-- ** Wijzigingsverzoek: .....**
+- ** Wijzigingsverzoek:** .....
 
 ## Aanvraag
 
 **Aanvrager**
 
-- **emailadres contactpersoon voor de inhoudelijke kant van de zaak
+- **emailadres contactpersoon voor de inhoudelijke kant van de zaak**
 - **Organisatie:** 
 
 ## Verzoek
