@@ -6,8 +6,7 @@ De teksten in de WIKI zijn ter ondersteuning van de behandeling van [issues](htt
 Eventuele reacties op de WIKI graag ook via [issues](https://github.com/dma61/VBPUOdsk/issues).
 
 # Labels
-De omschrijving van de bij de issues gebruikte labels zijn hier te vinden: https://github.com/dma61/VBPUOdsk/labels
-
+De omschrijving van de bij de issues gebruikte labels zijn [hier](https://github.com/dma61/VBPUOdsk/labels) te vinden
 
 # Open/ closed
 
