@@ -9,6 +9,6 @@ Eventuele reacties op de WIKI graag ook via [issues](https://github.com/dma61/VB
 De omschrijving van de bij de issues gebruikte labels zijn [hier](https://github.com/dma61/VBPUOdsk/labels) te vinden
 
 # Open/ closed
-Een issue kan worden gesloten als de vraag is beantwoord, een verbetering is verwerkt EN gedocumenteerd (label documenteren houdt in dat de documentatie nog moet worden aangepast). Dat geldt op dit moment voor deze [issues](https://github.com/dma61/VBPUOdsk/labels/documenteren) 
+Een issue kan worden gesloten als de vraag is beantwoord, een verbetering is verwerkt EN gedocumenteerd (label documenteren houdt in dat de documentatie nog moet worden aangepast). De navolgende [issues](https://github.com/dma61/VBPUOdsk/labels/documenteren) moeten nog in de documentatie worden verwerkt.
 
 
