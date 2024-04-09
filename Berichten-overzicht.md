@@ -24,5 +24,5 @@
 - **Administrateurs cohorten- en beleggingspools (ACB)**
 - **Brokers / Transfer agents (BR)**
 
-## Diagram-1. Vermogen (0001a)
+## Bericht 1. Vermogen (1a)
 ![VBH UML Class Diagram-1  Vermogen (0001a) drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/e8bf0285-bb2f-41e9-a0ad-7301c853520a)
