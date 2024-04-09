@@ -35,7 +35,7 @@
 ### Bericht 3. Pensioenprojectie (0001c)
 ![VBH UML Class Diagram-3  Pensioenprojectie (0001c) drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/ca6c0d98-a290-460e-bd58-661cf9fc8f0a)
 
-### Bericht 4. Rendementsinformatie(00002)
+### Bericht 4. Rendementsinformatie (00002)
 ![VBH UML Class Diagram-4  Rendementsinformatie (00002)  drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/cee21d84-e0cf-4c54-8e70-a27083677dcb)
 
 Overige berichten volgen.
