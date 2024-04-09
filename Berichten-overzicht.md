@@ -17,7 +17,7 @@
 | 13. Waarde-informatie beleggingspool (00555b)| FPR | naar | naar |      | van  |      |
 | 14. Betaalinformatie (00556)              | FPR   |      | naar |      | van  |      |
 
-### Legenda
+****Legenda****
 - **Pensioenuitvoeringsorganisaties (PUO)**
 - **Fiduciair managers (FM)**
 - **Beleggingsadministrateurs / Asset service provider (BA)**
