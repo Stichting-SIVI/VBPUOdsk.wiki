@@ -24,5 +24,16 @@
 - **Administrateurs cohorten- en beleggingspools (ACB)**
 - **Brokers / Transfer agents (BR)**
 
-## Bericht 1. Vermogen (1a)
+Hieronder volgen in draw.io opgestelde UML Class Diagrams per bericht.
+
+## Bericht 1. Vermogen (0001a)
 ![VBH UML Class Diagram-1  Vermogen (0001a) drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/e8bf0285-bb2f-41e9-a0ad-7301c853520a)
+
+## Bericht 2. Cashflow (0001b)
+![VBH UML Class Diagram-2  Cashflow (0001b) drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/2b0c827e-9896-42c3-ad37-471863ff45bc)
+
+## Bericht 3. Pensioenprojectie (0001c)
+![VBH UML Class Diagram-3  Pensioenprojectie (0001c) drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/ca6c0d98-a290-460e-bd58-661cf9fc8f0a)
+
+## Bericht 4. Rendementsinformatie(00002)
+![VBH UML Class Diagram-4  Rendementsinformatie (00002)  drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/cee21d84-e0cf-4c54-8e70-a27083677dcb)
