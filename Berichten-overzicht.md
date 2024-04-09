@@ -1,4 +1,4 @@
-## Figuur-12 – Overzicht berichten tussen zenders en ontvangers
+## Overzicht berichten tussen zenders en ontvangers
 
 | Berichtnaam                               | Soort | PUO  | FM   | BA   | ACB  | BR   |
 |-------------------------------------------|-------|------|------|------|------|------|
