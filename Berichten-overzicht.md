@@ -24,7 +24,7 @@
 - **Administrateurs cohorten- en beleggingspools (ACB)**
 - **Brokers / Transfer agents (BR)**
 
-## Hieronder volgen in draw.io opgestelde UML Class Diagrams per bericht.
+## Hieronder, per bericht, in draw.io opgestelde UML Class Diagrams.
 
 ### Bericht 1. Vermogen (0001a)
 ![VBH UML Class Diagram-1  Vermogen (0001a) drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/e8bf0285-bb2f-41e9-a0ad-7301c853520a)
