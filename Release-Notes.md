@@ -1,4 +1,4 @@
-# 202404 Release notes (10 april 2024) Milestone
+# 202404 Release notes (10 april 2024)
 
 ## Inleiding
 --------------
