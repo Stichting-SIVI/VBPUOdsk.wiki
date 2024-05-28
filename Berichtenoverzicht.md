@@ -16,7 +16,10 @@
 | 12. Waarde-informatie cohortenpool (00555a)| FPR  | van  | naar |      | van  |      |
 | 13. Waarde-informatie beleggingspool (00555b)| FPR | naar | naar |      | van  |      |
 | 14. Betaalinformatie (00556)              | FPR   |      | naar |      | van  |      |
+| Feedback Message                          | Both[^1]  |      |       |      |     |       |
 
+[^1]: The Feedback Message can be used for both FPR and SPR and is always a response to a received messages; one of the other 14. 
+ 
 ****Legenda****
 - **Pensioenuitvoeringsorganisaties (PUO)**
 - **Fiduciair managers (FM)**
