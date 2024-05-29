@@ -41,4 +41,8 @@
 ### Bericht 4. Rendementsinformatie (00002)
 ![VBH UML Class Diagram-4  Rendementsinformatie (00002)  drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/cee21d84-e0cf-4c54-8e70-a27083677dcb)
 
+### Feedback message
+![image](https://github.com/dma61/VBPUOdsk/assets/1950322/86aa9193-f3b4-412f-8657-2b7e4c093c55)
+
+
 Overige berichten volgen.
