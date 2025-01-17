@@ -1,11 +1,13 @@
+### **Activity Diagram** ##
+
 This activity diagram outlines various scenarios for handling error situations between the **Pension Service Provider (PSP)** and the **Fiduciary Manager (FM)**. The scenarios involve synchronous and asynchronous validations with varying outcomes, such as approved, rejected, or invalid feedback messages. The flow demonstrates the sequence of interactions, validations, and responses between the participants.
 
-![](https://private-user-images.githubusercontent.com/40469912/392809129-09c9f587-09c2-4f51-9f92-ec7f5ad074ad.svg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzcwNTAwMDYsIm5iZiI6MTczNzA0OTcwNiwicGF0aCI6Ii80MDQ2OTkxMi8zOTI4MDkxMjktMDljOWY1ODctMDljMi00ZjUxLTlmOTItZWM3ZjVhZDA3NGFkLnN2Zz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAxMTYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMTE2VDE3NDgyNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdmOTVlMTI3YjJhN2MyZGNiZjIwMDNmOTdlZWVjOWQ1NzYyMzI5MDNjMDc2NzgxZTA3OGJmY2EyYTViZGMyYjgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.SAhq4MCHK4vCt9IAIqfxRu5YoadIQ08LHz5LXN2_uJg)
+![](https://private-user-images.githubusercontent.com/40469912/392888990-59b4ce58-2928-48e0-9601-6da8d3651af5.svg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzcxMTAyOTcsIm5iZiI6MTczNzEwOTk5NywicGF0aCI6Ii80MDQ2OTkxMi8zOTI4ODg5OTAtNTliNGNlNTgtMjkyOC00OGUwLTk2MDEtNmRhOGQzNjUxYWY1LnN2Zz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAxMTclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMTE3VDEwMzMxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTFlYTU3NTZlZWYzZDVjNjdkNTkyZDY2OGY1NWMzZTg2NTRiMDg0NGQwYzFmNTU1YjY2MDRiMDk0Njg4M2ZmMjcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.CIB98tQCiInV2o2LMBiSs0-Jg0JnOGXxALH-V6kFJzU)
 
-Source: #issue 75
+Source: [issue #75](https://github.com/dma61/VBPUOdsk/issues/75#issuecomment-2520678687)
 
 ----
-In text:
+### **Activity Diagram** as text:
 
 #### **Scenario 1: Synchronous Validation - OK**
 - **PSP** sends `Bericht_1._Vermogen_(0001a)` to **FM**.
