@@ -2,7 +2,7 @@
 
 This activity diagram outlines various scenarios for handling error situations between the **Pension Service Provider (PSP)** and the **Fiduciary Manager (FM)**. The scenarios involve synchronous and asynchronous validations with varying outcomes, such as approved, rejected, or invalid feedback messages. The flow demonstrates the sequence of interactions, validations, and responses between the participants.
 
-![](https://private-user-images.githubusercontent.com/1950322/406132316-db97b1ac-f3e8-4773-bef9-91c74801c1ed.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzgwODIyNTYsIm5iZiI6MTczODA4MTk1NiwicGF0aCI6Ii8xOTUwMzIyLzQwNjEzMjMxNi1kYjk3YjFhYy1mM2U4LTQ3NzMtYmVmOS05MWM3NDgwMWMxZWQucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI1MDEyOCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNTAxMjhUMTYzMjM2WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9Mzk4MzE2MGJlYjhkMmRkNjZmYmU5NmU1ZDQ0NjJjNWY1ZTJiYTg4Y2NkMDVkMjkzZTQxNDc2NDQ3ZmJlZmFiYSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.6IKbkHeVmzTboromPiLueRVw9EkuPgMFTxt6vmV08Ls)
+![image](https://github.com/user-attachments/assets/7407bd7c-3f28-42ba-89ee-14fc2f97cd02)
 
 Source: [issue #75](https://github.com/dma61/VBPUOdsk/issues/75#issuecomment-2520678687)
 
