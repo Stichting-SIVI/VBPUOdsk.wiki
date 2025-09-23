@@ -78,7 +78,7 @@ Onderstaande schema’s tonen altijd de meest recente `latest.svg`.
 ![Bericht 13](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_13._Waarde-informatie_beleggingspool_(00555b)/MessageStructureView/latest.svg?sanitize=true)
 
 ## Bericht 14 – Betalingsinformatie (00556)
-![Bericht 14](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_14._Betalinformatie_(00556)/MessageStructureView/latest.svg?sanitize=true)
+![Bericht 14](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_14._Betaalinformatie_(00556)/MessageStructureView/latest.svg?sanitize=true)
 
 ## Feedback Message (extra)
 ![Feedback Message](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO_Feedback_Message/MessageStructureView/Feedback_message.svg?sanitize=true)
