@@ -6,10 +6,10 @@
 | 2. Cashflow (0001b)                       | SPR   | van  | naar |      |      |      |     |
 | 3. Pensioenprojectie (0001c)              | SPR   | van  | naar |      |      |      | naar|
 | 4. Rendementsinformatie (00002)           | SPR   | naar |      | van  |      |      |     |
-| 5. Orderopdracht (00541)                  | FPR   | van  |      |      |      | naar |     |
-| 6. Orderconfirmation (00542)              | FPR   | naar |      |      |      | van  |     |
-| 7. Mutatiesaldi (00551)                   | FPR <sup>1</sup>  | van  |      |      | naar |      |     |
-| 8. Reconciliatie-informatie (00552a)      | FPR <sup>1</sup>  |      | van  | van  | naar |      |     |
+| 5. Orderopdracht (00541)                  | FPR <sup>1</sup>  | van  |      |      |      | naar |     |
+| 6. Orderconfirmation (00542)              | FPR <sup>1</sup>  | naar |      |      |      | van  |     |
+| 7. Mutatiesaldi (00551)                   | FPR <sup>2</sup>  | van  |      |      | naar |      |     |
+| 8. Reconciliatie-informatie (00552a)      | FPR <sup>2</sup>  |      | van  | van  | naar |      |     |
 | 9. PUO-reconciliatie-informatie (00552b)  | FPR <sup>2</sup>  | van  |      |      | naar |      |     |
 | 10. Stuurinformatiebeleggingspools (00553)| FPR <sup>2</sup>  |      | naar |      | van  |      |     |
 | 11. Rebalancinginformatie (00554)         | FPR <sup>2</sup>  |      | naar |      | van  |      |     |
