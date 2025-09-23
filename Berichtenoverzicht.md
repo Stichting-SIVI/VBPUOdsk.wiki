@@ -34,20 +34,51 @@
 ## Hieronder, per bericht, opgestelde UML Class Diagrams. / Below, UML Class Diagrams are provided per message.
 Disclaimer: In case of any discrepancy with the JSON schema, the schema takes precedence.
 
-### Bericht 1. Vermogen (0001a) 
-![VBH UML Class Diagram-1  Vermogen (0001a) drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/e8bf0285-bb2f-41e9-a0ad-7301c853520a)
+# VBPUO – MessageStructureView Overzicht
 
-### Bericht 2. Cashflow (0001b)
-![VBH UML Class Diagram-2  Cashflow (0001b) drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/2b0c827e-9896-42c3-ad37-471863ff45bc)
+Onderstaande schema’s tonen altijd de meest recente `latest.svg`.
 
-### Bericht 3. Pensioenprojectie (0001c) / [Raw format](https://github.com/dma61/VBPUOdsk/blob/main/VBPUO-Bericht_3._Pensioenprojectie_(0001c)/MessageStructureView/dated%20versions%20(temp)/20250124%20PUML001c.png?raw=true) / [Source (puml)](https://github.com/dma61/VBPUOdsk/tree/main/VBPUO-Bericht_3._Pensioenprojectie_(0001c)/MessageStructureView))
-![VBH UML Class Diagram-3  Pensioenprojectie (0001c) puml](https://raw.githubusercontent.com/dma61/VBPUOdsk/e17003f01f6f1173892525d84fa94d8f2e57be29/VBPUO-Bericht_3._Pensioenprojectie_(0001c)/MessageStructureView/PUML001c.png)
+## Bericht 1 – Vermogen (0001a)
+![Bericht 1](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_1._Vermogen_(0001a)/MessageStructureView/latest.svg?sanitize=true)
 
-### Bericht 4. Rendementsinformatie (00002)
-![VBH UML Class Diagram-4  Rendementsinformatie (00002)  drawio](https://github.com/dma61/VBPUOdsk/assets/1950322/cee21d84-e0cf-4c54-8e70-a27083677dcb)
+## Bericht 2 – Cashflow (0001b)
+![Bericht 2](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_2._Cashflow_(0001b)/MessageStructureView/latest.svg?sanitize=true)
 
-### Feedback message
-![image](https://github.com/dma61/VBPUOdsk/assets/1950322/86aa9193-f3b4-412f-8657-2b7e4c093c55)
+## Bericht 3 – Pensioenprojectie (0001c)
+![Bericht 3](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_3._Pensioenprojectie_(0001c)/MessageStructureView/latest.svg?sanitize=true)
 
+## Bericht 4 – Rendementsinformatie (0002)
+![Bericht 4 – Rendementsinformatie](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_4._Rendementsinformatie_(00002)/MessageStructureView/latest.svg?sanitize=true)
 
-Overige berichten volgen
+## Bericht 5 – Orderopdracht (00541)
+![Bericht 5](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_5._Orderopdracht_(00541)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 6 – Orderconfirmation (00542)
+![Bericht 6](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_6._Orderconfirmation_(00542)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 7 – Mutatiesaldi (00551)
+![Bericht 7](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_7._Mutatiesaldi_(00551)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 8 – Reconciliatie-informatie (00552a)
+![Bericht 8](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_8._Reconciliatie-informatie_(00552a)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 9 – PUO-reconciliatie-informatie (00552b)
+![Bericht 9](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_9._PUO-reconciliatie-informatie_(00552b)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 10 – Stuurinformatie beleggingspools (00553)
+![Bericht 10](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_10._Stuurinformatiebeleggingspools_(00553)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 11 – Rebalancinginformatie (00554)
+![Bericht 11](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_11._Rebalancinginformatie_(00554)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 12 – Waarde-informatie cohortenpool (00555a)
+![Bericht 12](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_12._Waarde-informatie_cohortenpool_(00555a)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 13 – Waarde-informatie beleggingspool (00555b)
+![Bericht 13](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_13._Waarde-informatie_beleggingspool_(00555b)/MessageStructureView/latest.svg?sanitize=true)
+
+## Bericht 14 – Betalingsinformatie (00556)
+![Bericht 14](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO-Bericht_14._Betalinformatie_(00556)/MessageStructureView/latest.svg?sanitize=true)
+
+## Feedback Message (extra)
+![Feedback Message](https://raw.githubusercontent.com/dma61/VBPUOdsk/main/VBPUO_Feedback_Message/MessageStructureView/latest.svg?sanitize=true)
