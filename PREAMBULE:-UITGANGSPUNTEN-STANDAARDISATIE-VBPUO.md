@@ -1,7 +1,5 @@
 ---
 
-> # PREAMBULE: UITGANGSPUNTEN STANDAARDISATIE VBPUO
->
 > Het doel van standaardisatie is een naadloze en efficiënte informatie-uitwisseling tussen alle partijen in de keten.  
 > De VBPUO-standaard rust op de volgende uitgangspunten:
 >
