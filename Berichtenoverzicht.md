@@ -143,8 +143,8 @@ Onderstaande schema’s tonen altijd de meest recente `latest.svg`.
 
 
 ## Feedback Message
+_Gewijzigd op: 2026-07-16 | versie: 001.02_
 
-_Gewijzigd op: 2026-06-24 | versie: 001.02_
 
 
 
