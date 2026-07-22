@@ -4,7 +4,7 @@ This activity diagram outlines various scenarios for handling error situations b
 
 ![image](https://github.com/user-attachments/assets/7407bd7c-3f28-42ba-89ee-14fc2f97cd02)
 
-Source: [issue #75](https://github.com/dma61/VBPUOdsk/issues/75#issuecomment-2520678687)
+Source: [issue #75](https://github.com/Stichting-SIVI/VBPUOdsk/issues/75#issuecomment-2520678687)
 
 ----
 ### **Activity Diagram** as text:
