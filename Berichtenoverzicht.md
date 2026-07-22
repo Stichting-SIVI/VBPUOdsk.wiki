@@ -11,24 +11,28 @@
 
 
 
-| Berichtnaam                                  | Soort              | PUO  | FM   | BA   | ACB  | BR   | LDI  |
-|----------------------------------------------|--------------------| ---- | ---- | ---- | ---- | ---- | ---- |
-| 1. Vermogen (0001a)                          | SPR                | van  | naar |      |      |      |      |
-| 2. Cashflow (0001b)                          | SPR                | van  | naar |      |      |      |      |
-| 3. Pensioenprojectie (0001c)                 | SPR                | van  | naar |      |      |      | naar |
-| 4. Rendementsinformatie (00002)              | SPR                | naar |      | van  |      |      |      |
-| 5. Orderopdracht (00541)                     | FPR                | van  |      |      |      | naar |      |
-| 6. Orderconfirmation (00542)                 | FPR                | naar |      |      |      | van  |      |
-| 10. Stuurinformatiebeleggingspools (00553)   | FPR <sup>2</sup>   |      | naar |      | van  |      |      |
-| 13. Waarde-informatie beleggingspool (00555b) | FPR <sup>2</sup>   | naar | naar |      | van  |      |      |
-| 14. Betaalinformatie (00556)                 | FPR <sup>2</sup>   |      | naar |      | van  |      |      |
-| 15. Corporate Actions (00557)                | FPR <sup>?</sup>   | naar |      | van  |      |      |      |
-| Feedback Message                             | all <sup>3</sup>   |      |      |      |      |      |      |
+Vanaf release 2027 zijn 10 inhoudelijke berichten en het Feedbackbericht actief; 5 berichten
+uit het FPR gelaagde ordermodel zijn vervallen.
 
-<sup>1</sup> FPR direct ordermodel.  
-<sup>2</sup> FPR uitgebreider, gelaagd ordermodel.  
-<sup>3</sup> Het Feedbackbericht kan zowel voor FPR als SPR worden gebruikt en is altijd een antwoord op een ontvangen bericht; een van de overige berichten.  
-<sup>?</sup> Voor bericht 15 is nog niet vastgesteld of het bij het directe (<sup>1</sup>) of het gelaagde (<sup>2</sup>) ordermodel hoort. Zie [#87](https://github.com/Stichting-SIVI/VBPUOdsk/issues/87) en §4.5.7 van de handleiding.
+| Berichtnaam                                   | PUO  | FM   | BA   | LDI  |
+|-----------------------------------------------| ---- | ---- | ---- | ---- |
+| 1. Vermogen (0001a)                           | van  | naar |      |      |
+| 2. Cashflow (0001b)                           | van  | naar |      |      |
+| 3. Pensioenprojectie (0001c)                  | van  | naar |      | naar |
+| 4. Rendementsinformatie (00002)               | naar |      | van  |      |
+| 5. Orderopdracht (00541)                      | van  |      | naar |      |
+| 6. Orderconfirmation (00542)                  | naar |      | van  |      |
+| 10. Stuurinformatiebeleggingspools (00553)    |      | naar | van  |      |
+| 13. Waarde-informatie beleggingspool (00555b) | naar |      | van  |      |
+| 14. Betaalinformatie (00556)                  | van  | naar | van  |      |
+| 15. Corporate Actions (00557)                 | naar | van  | van  |      |
+| Feedback Message                              |      |      |      |      |
+
+Het Feedbackbericht kan zowel voor FPR als SPR worden gebruikt en is altijd een antwoord op
+een ontvangen bericht; een van de overige berichten.
+
+> **Bron:** [Tabel 12 in §6.4 van de handleiding](https://stichting-sivi.github.io/VBPUOdsk-docs-prepare/print_page/#chapter-6-4-berichten).
+> Houd die aan als er verschil is met deze pagina.
 
 
 
@@ -36,17 +40,21 @@
 
 
 
-- **Pensioenuitvoeringsorganisaties (PUO)**
+- **Pensioenuitvoeringsorganisaties (PUO)** — hieronder vallen ook Zelf Administrerende Fondsen (ZAF)
 
 - **Fiduciair managers (FM)**
 
-- **Beleggingsadministrateurs / Asset service provider (BA)**
+- **Beleggingsadministrateurs / asset serviceprovider (BA)**
 
-- **Administrateurs cohorten- en beleggingspools (ACB)**
+- **Liability-Driven Investment-managers (LDI)**
 
-- **Brokers / Transfer agents (BR)**
+**Vervallen rollen**
 
-- **Liability-Driven Investment Managers LDI**
+- **Administrateur cohorten- en beleggingspools (ACB)** — als zelfstandige actor vervallen. In de praktijk wordt deze rol ingevuld door de BA of soms de PUO. Omdat de ACB-rol per juli 2026 niet meer als afzonderlijke partij voorkwam, is de kolom uit de matrix verwijderd. Zie [#131](https://github.com/Stichting-SIVI/VBPUOdsk/issues/131).
+
+- **Brokers / Transfer agents (BR)** — komt in de matrix van release 2027 niet meer voor; de berichten 5 en 6 lopen nu via de BA.
+
+Let op: elke ontvangende partij ontvangt het bericht rechtstreeks van de verzender.
 
 
 
