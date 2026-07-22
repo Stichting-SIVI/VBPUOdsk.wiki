@@ -22,13 +22,13 @@
 | 10. Stuurinformatiebeleggingspools (00553)   | FPR <sup>2</sup>   |      | naar |      | van  |      |      |
 | 13. Waarde-informatie beleggingspool (00555b) | FPR <sup>2</sup>   | naar | naar |      | van  |      |      |
 | 14. Betaalinformatie (00556)                 | FPR <sup>2</sup>   |      | naar |      | van  |      |      |
-| 15. Corporate Actions (00557)                | FPR <sup>2</sup>   | naar | <sup>?</sup> | <sup>?</sup> | <sup>?</sup> |      |      |
+| 15. Corporate Actions (00557)                | FPR <sup>?</sup>   | naar |      | van  |      |      |      |
 | Feedback Message                             | all <sup>3</sup>   |      |      |      |      |      |      |
 
 <sup>1</sup> FPR direct ordermodel.  
 <sup>2</sup> FPR uitgebreider, gelaagd ordermodel.  
 <sup>3</sup> Het Feedbackbericht kan zowel voor FPR als SPR worden gebruikt en is altijd een antwoord op een ontvangen bericht; een van de overige berichten.  
-<sup>?</sup> **Nog in te vullen.** De informatierichting van bericht 15 loopt van de vermogensbeheerketen naar de PUO, maar welke partijsoorten precies als verzender optreden staat beschreven in §4.5.7 van de handleiding en is hier nog niet overgenomen. Zie [#87](https://github.com/Stichting-SIVI/VBPUOdsk/issues/87).
+<sup>?</sup> Voor bericht 15 is nog niet vastgesteld of het bij het directe (<sup>1</sup>) of het gelaagde (<sup>2</sup>) ordermodel hoort. Zie [#87](https://github.com/Stichting-SIVI/VBPUOdsk/issues/87) en §4.5.7 van de handleiding.
 
 
 
