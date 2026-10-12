@@ -12,8 +12,11 @@ issues zijn verwerkt.
 
 | Release | Tag | AOS-definitieversie |
 |---------|-----|---------------------|
-| Release 2026 | [v1.3.1](https://github.com/Stichting-SIVI/VBPUOdsk/releases/tag/v1.3.1) | 001.04 |
-| Release 2027 (kandidaat) | [v1.4.0](https://github.com/Stichting-SIVI/VBPUOdsk/releases/tag/v1.4.0) | 001.05 |
+| Release 2027 | [v1.4.0](https://github.com/Stichting-SIVI/VBPUOdsk/releases/tag/v1.4.0) | 001.05 (feedbackbericht 001.02) |
+| Release 2026 (patch) | [v1.3.2](https://github.com/Stichting-SIVI/VBPUOdsk/releases/tag/v1.3.2) | 001.04 |
+
+De prerelease van release 2027 (17 juli 2026) staat vast als tag
+[v1.4.0-prerelease](https://github.com/Stichting-SIVI/VBPUOdsk/tree/v1.4.0-prerelease).
 
 > De GitHub-release (`v1.3.x`) en de AOS-definitieversie (`001.04`) zijn twee verschillende
 > versiesystemen. De AOS-versie beschrijft de definitie, de GitHub-release de publicatie
