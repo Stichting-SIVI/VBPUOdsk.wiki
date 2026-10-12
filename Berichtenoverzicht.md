@@ -131,7 +131,7 @@ Onderstaande schema’s tonen altijd de meest recente `latest.svg`.
 ![Bericht 15](https://raw.githubusercontent.com/Stichting-SIVI/VBPUOdsk/refs/heads/main/VBPUO-Bericht_15._Corporate_Actions_(00557)/MessageStructureView/latest.svg)
 
 ## Feedback Message
-_Gewijzigd op: 2026-07-16 | versie: 001.02_
+_Gewijzigd op: 2026-10-12 | versie: 001.02_
 
 
 
